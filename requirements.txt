@@ -1,0 +1,7 @@
+pandas
+scikit-learn
+fastapi
+SQLAlchemy
+psycopg[binary]
+python-dotenv
+
