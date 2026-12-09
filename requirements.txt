@@ -4,4 +4,6 @@ fastapi
 SQLAlchemy
 psycopg[binary]
 python-dotenv
+matplotlib
+seaborn
 
